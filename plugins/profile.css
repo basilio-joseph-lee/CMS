@@ -1,0 +1,37 @@
+/* Profile Container */
+.profile-container {
+    border-top-left-radius: .5rem;
+    border-bottom-left-radius: .5rem;
+    background-color: #1e1e1e; /* Dark background color */
+  }
+  
+  /* Profile Image */
+  .profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+  }
+  
+  /* Increase font sizes */
+  .profile-container h4,
+  .profile-container p {
+    font-size: 18px;
+  }
+  
+  /* Card Container */
+  .card-container {
+    border-top-right-radius: .5rem;
+    border-bottom-right-radius: .5rem;
+    background-color: #1e1e1e; /* Dark background color */
+  }
+  
+  /* Card Content */
+  .card-content {
+    color: #fff;
+  }
+  .red-theme {
+    background-color: #c41414; /* Red background color */
+    color: #fff; /* White text color */
+}
+
+  
