@@ -17,7 +17,7 @@ if (basename(__FILE__) == basename($_SERVER["SCRIPT_FILENAME"])) {
 $servername = "localhost";
 $username = "root";
 $password = "";
-$dbname = "cms";
+$dbname = "Clinic";
 
 $conn = new mysqli($servername, $username, $password, $dbname);
 
